@@ -11,7 +11,7 @@ indent-style = "tab"
 skip-magic-trailing-comma = false
 
 [project]
-name = "example_project"
+name = "package_name"
 version = "0.0.1"
 authors = [
   { name="Sven van der Maas", email="svenvdm2013@gmail.com" },
