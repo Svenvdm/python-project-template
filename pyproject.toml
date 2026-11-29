@@ -1,10 +1,9 @@
 [tool.ruff]
 line-length = 80
 indent-width = 4
-target-version = "py312"
-
+requires-python = ">=3.12"
 [tool.ruff.lint]
-select = ["E", "F", "I"]
+select = ["E", "F", "I", "W", "B", "UP", "SIM"]
 
 [tool.ruff.format]
 quote-style = "double"
