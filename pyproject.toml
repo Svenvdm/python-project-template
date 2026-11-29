@@ -17,7 +17,7 @@ authors = [
   { name="Sven van der Maas", email="svenvdm2013@gmail.com" },
 ]
 description = "A small example package"
-readme = "README.md"
+readme = "README.rst"
 requires-python = ">=3.12"
 classifiers = [
     "Programming Language :: Python :: 3",
